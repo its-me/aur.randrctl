@@ -28,6 +28,7 @@ prepare() {
     -e 's/pkg_resources\.get_distribution("randrctl")\.version/importlib.metadata.version("randrctl")/' \
     -e "s#pkg_resources.resource_filename('randrctl', 'setup/config.yaml')#importlib.resources.files('randrctl').joinpath('setup/config.yaml')#" \
     -e "s#pkg_resources.resource_filename('randrctl', 'setup/99-randrctl.rules')#importlib.resources.files('randrctl').joinpath('setup/99-randrctl.rules')#" \
+    -e 's/regex = f"/regex = rf"/' \
     randrctl/cli.py
 }
 
