@@ -4,7 +4,7 @@
 [![CI](https://github.com/its-me/aur.randrctl/actions/workflows/ci.yaml/badge.svg)](https://github.com/its-me/aur.randrctl/actions/workflows/ci.yaml)
 [![Update](https://github.com/its-me/aur.randrctl/actions/workflows/update.yaml/badge.svg)](https://github.com/its-me/aur.randrctl/actions/workflows/update.yaml)
 
-Automated [AUR package](https://aur.archlinux.org/packages/randrctl) for [randrctl](http://github.com/koiuo/randrctl): new upstream versions are picked up daily, built, and published by the [AUR Package Automation Workflow](https://github.com/its-me/aur-workflow).
+Automated [AUR package](https://aur.archlinux.org/packages/randrctl) for [randrctl](http://github.com/koiuo/randrctl): new upstream versions are picked up daily, built, and published by the [AUR package automation workflow](https://github.com/its-me/aur-workflow).
 
 > Lightweight profile based screen manager for X.
 
@@ -14,7 +14,7 @@ Automated [AUR package](https://aur.archlinux.org/packages/randrctl) for [randrc
 |---|---|
 | AUR package | https://aur.archlinux.org/packages/randrctl |
 | Upstream | http://github.com/koiuo/randrctl |
-| Upstream license | GPL-3.0 |
+| Upstream license | GPL-3.0-only |
 | Package type | built from the upstream release tarball |
 | Version tracking | latest upstream GitHub release, checked daily |
 
@@ -71,4 +71,4 @@ This repository is maintained by the [aur-workflow](https://github.com/its-me/au
 
 The packaging files in this repository are licensed under [MIT](LICENSE).
 
-randrctl itself is licensed under GPL-3.0 — see [upstream](https://github.com/koiuo/randrctl/blob/master/LICENSE.txt).
+randrctl itself is licensed under GPL-3.0-only — see [upstream](https://github.com/koiuo/randrctl/blob/master/LICENSE.txt).
